@@ -1,0 +1,211 @@
+﻿node.exe : 
+prisma:cli:bin Failed 
+to initialize the 
+command state: Error: 
+ENOENT: no such file 
+or directory, open 'C:\
+Users\deban\AppData\Roa
+ming\prisma-nodejs\Conf
+ig\commands.json' 
++2225ms
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (prisma:cli:bi   
+ n ...s.json' +2225    
+ms:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+prisma:config:defineCon
+fig [default]: '{\n  
+"loadedFromFile": 
+null\n}' +1793ms
+prisma:config:defineCon
+fig [config.schema]: 
+'prisma/schema.prisma' 
++1ms
+prisma:config:defineCon
+fig 
+[config.datasource]: 
+'{\n  "url": 
+"file:./dev.db"\n}' 
++0ms
+prisma:config:defineCon
+fig 
+[config.migrations]: 
+'{\n  "path": "prisma/m
+igrations"\n}' +0ms
+prisma:config:loadConfi
+gFromFile Config file 
+loaded in 191.52ms +1ms
+prisma:config:PrismaCon
+fig Parsing 
+PrismaConfigInternal: 
+'{\n' +
+  '  "loadedFromFile": 
+null,\n' +
+  '  "schema": "prisma/
+schema.prisma",\n' +
+  '  "datasource": 
+{\n' +
+  '    "url": 
+"file:./dev.db"\n' +
+  '  },\n' +
+  '  "migrations": 
+{\n' +
+  '    "path": 
+"prisma/migrations"\n' 
++
+  '  }\n' +
+  '}' +4ms
+prisma:config:PrismaCon
+fig Short-circuit: 
+input is already a 
+PrismaConfigInternal 
+object +0ms
+Loaded Prisma config 
+from prisma.config.ts.
+
+prisma:engines 
+binaries to download 
+schema-engine +2416ms
+prisma:getSchema 
+Reading schema from 
+single file C:\Users\de
+ban\OneDrive\Desktop\ta
+sk management app\backe
+nd\prisma\schema.prisma
+ +204ms
+prisma:getSchema 
+Reading schema from 
+single file C:\Users\de
+ban\OneDrive\Desktop\ta
+sk management app\backe
+nd\prisma\schema.prisma
+ +1ms
+prisma:getConfig Using 
+getConfig Wasm +36ms
+prisma:cli:checkpoint 
+Error from tryToReadDat
+aFromSchema() while 
+processing the schema. 
+This is not a fatal 
+error. It will 
+continue without the 
+processed data. +29ms
+prisma:cli:checkpoint {
+  "name": 
+"GetConfigError"
+} +0ms
+prisma:cli:checkpoint r
+unCheckpointClientCheck
+(): Execution time for 
+getting info: 
+71.19830000000002 ms 
++0ms
+prisma:getSchema 
+Reading schema from 
+single file C:\Users\de
+ban\OneDrive\Desktop\ta
+sk management app\backe
+nd\prisma\schema.prisma
+ +21ms
+Prisma schema loaded 
+from 
+prisma\schema.prisma.
+prisma:getConfig Using 
+getConfig Wasm +29ms
+Error: GetConfigError: 
+Prisma schema 
+validation - 
+(get-config wasm)
+Error code: P1012
+error: The datasource 
+property `url` is no 
+longer supported in 
+schema files. Move 
+connection URLs for 
+Migrate to 
+`prisma.config.ts` and 
+pass either `adapter` 
+for a direct database 
+connection or 
+`accelerateUrl` for 
+Accelerate to the 
+`PrismaClient` 
+constructor. See https:
+//pris.ly/d/config-data
+source and https://pris
+.ly/d/prisma7-client-co
+nfig
+  -->  
+prisma\schema.prisma:7
+   | 
+ 6 |   provider = 
+"sqlite"
+ 7 |   url      = 
+env("DATABASE_URL")
+   | 
+
+Validation Error 
+Count: 1
+[Context: getConfig]
+
+Prisma CLI Version : 
+7.5.0
+    at C:\Users\deban\O
+neDrive\Desktop\task 
+management app\backend\
+node_modules\prisma\bui
+ld\index.js:203:1073
+    at e.with (C:\Users
+\deban\OneDrive\Desktop
+\task management app\ba
+ckend\node_modules\pris
+ma\build\index.js:163:4
+1043)
+    at hy (C:\Users\deb
+an\OneDrive\Desktop\tas
+k management app\backen
+d\node_modules\prisma\b
+uild\index.js:203:1043)
+    at HT (C:\Users\deb
+an\OneDrive\Desktop\tas
+k management app\backen
+d\node_modules\prisma\b
+uild\index.js:222:1318)
+    at Vn (C:\Users\deb
+an\OneDrive\Desktop\tas
+k management app\backen
+d\node_modules\prisma\b
+uild\index.js:222:1109)
+    at async e.parse (C
+:\Users\deban\OneDrive\
+Desktop\task 
+management app\backend\
+node_modules\prisma\bui
+ld\index.js:576:285)
+    at async e.parse (C
+:\Users\deban\OneDrive\
+Desktop\task 
+management app\backend\
+node_modules\prisma\bui
+ld\index.js:1060:2319)
+    at async Ior (C:\Us
+ers\deban\OneDrive\Desk
+top\task management app
+\backend\node_modules\p
+risma\build\index.js:46
+51:136)
